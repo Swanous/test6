@@ -1,3 +1,6 @@
 version: 2
 updates: 1
-team: []
+team:
+  - name: EZ
+    avatarUrl: https://pub.mini-tools.uk/30-day/7777c746-391c-4f2d-b5ff-2c96fcbe019c.png
+    id: 62192026-1099-40d4-8d12-bbb397e42557
